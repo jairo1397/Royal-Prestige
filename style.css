@@ -1,0 +1,92 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+    font-family: 'Gilroy-Bold';
+    src: url(fonts/Gilroy-Bold.otf);
+    font-weight: regular;
+}
+
+#contenido1 {
+    background-color: black;
+}
+
+
+#img {
+    object-fit: fill;
+    position: absolute;
+    right: 0px;
+    left: 0px;
+    top: 0px;
+    bottom: 0px;
+    min-width: 100%;
+    min-height: 100%;
+    width: 100%;
+    height: 100vh;
+    z-index: -100;
+    background-size: cover;
+    overflow: hidden;
+}
+
+
+#millones {
+    font-size: 122pt;
+    font-family: 'Roboto', sans-serif;
+    color: #FFF;
+    left: 15%;
+    top: 30%;
+    position: absolute;
+}
+.imagen-foto {
+    position: absolute;
+    width: 11.2rem;
+    height: 11.2rem;
+    top: 2.4rem;
+    right: 2.1rem;
+    z-index: 1;
+    transform: rotate(4.9deg);
+}
+.texto-nombre {
+    position: absolute;
+    top: 50%;
+    left: 51%;
+    color: #004d9f;
+    font-family: Gilroy-Bold, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+    z-index: 2;
+    text-align: center;
+}
+
+
+/* 768x384 */
+@media only screen and (max-width: 768px) {
+
+    .millones {
+        font-size: 85pt !important;
+        font-family: 'Anton';
+        color: #debe5c !important;
+        left: 45%;
+        top: 53%;
+        font-style: normal;
+        position: absolute;
+    
+    }
+    .date {
+        font-size: 35pt !important;
+        font-family: 'Anton';
+        color: #debe5c !important;
+        left: 89%;
+        top: 75%;
+        font-style: normal;
+        position: absolute;
+    
+    }
+  
+
+
+}
+
+
